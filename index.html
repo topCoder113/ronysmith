@@ -5,11 +5,11 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#090d16" />
-  <meta name="description" content="Rony Smith builds thoughtful web experiences, full-stack products, and AI integrations." />
-  <meta property="og:title" content="Rony Smith | Web Developer" />
+  <meta name="description" content="Rony Smith is a Senior Full-Stack Developer with 7 years of experience building reliable web applications and AI-powered products." />
+  <meta property="og:title" content="Rony Smith | Senior Full-Stack Developer" />
   <meta property="og:site_name" content="Rony Smith Portfolio" />
   <title>Rony Smith | Portfolio</title>
-  <link rel="icon" type="image/x-icon" href="src/png/main-favicon.png" />
+  <link rel="icon" type="image/png" href="src/png/rony-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <!-- aos cdn -->
@@ -23,9 +23,6 @@
 </head>
 
 <body class="body has-announcement">
-  <audio loop="" id="audioPlayer" style="display: none">
-    <source src="src/mp3/preloader.mp3" type="audio/mp3" />
-  </audio>
   <div id="preloader"></div>
   <noscript>Allow Javascript</noscript>
 
@@ -46,7 +43,7 @@
     <div class="navbar" id="navbar">
       <a class="logo" href="#home" aria-label="Rony Smith home">
         <span class="logo-mark" aria-hidden="true"><img src="src/png/rony-logo.png" alt="" /></span>
-        <span class="logo-wordmark">Rony Smith<span>Web &amp; AI developer</span></span>
+        <span class="logo-wordmark">Rony Smith<span>Senior Full-Stack Developer</span></span>
       </a>
       <div class="navbar-tabs" id="navbar-tabs">
         <ul class="navbar-tabs-ul">
@@ -99,17 +96,25 @@
     <section class="landing-page-container" id="home">
       <div class="hero-grid">
         <div class="text-content" data-aos="fade-up">
-          <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span> Independent developer · Available for select projects</p>
-          <h1 class="hero-title">Digital experiences,<br /><span>made to matter.</span></h1>
-          <p class="hero-description">I'm Rony Smith, a web developer building thoughtful full-stack products and AI-powered experiences for ambitious teams.</p>
+          <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span> Available for select projects</p>
+          <h1 class="hero-title" aria-label="Senior Full-Stack Developer."><span class="hero-title-line" aria-hidden="true">Senior Full-Stack</span><span class="hero-title-line hero-title-highlight" aria-hidden="true">Developer.</span></h1>
+          <p class="hero-description">I deliver complete software solutions, from polished frontend experiences to reliable backends, integrations, and AI-powered features.</p>
           <div class="contact-btn-div">
-            <a class="hero-primary-link" href="#projects">Explore selected work <span aria-hidden="true">&#8594;</span></a>
-            <a class="hero-secondary-link" href="https://calendly.com/smithrony0619/">Start a conversation <span aria-hidden="true">&#8599;</span></a>
+            <a class="hero-primary-link" href="#projects">View My Work <span aria-hidden="true">&#8594;</span></a>
+            <a class="hero-secondary-link" href="#contact">Contact Me <span aria-hidden="true">&#8599;</span></a>
           </div>
-          <div class="hero-meta"><span>Web · Product · AI</span><span>Clear process, careful execution</span></div>
+          <div class="hero-meta"><span>7 years of experience</span><span>Frontend · Backend · AI</span></div>
         </div>
         <a class="hero-featured" href="#projects" aria-label="Explore the Leo's Fitness Lab project" data-aos="fade-up" data-aos-delay="150">
           <img src="src/webp/New Bitmap Image1.png" alt="Leo's Fitness Lab website shown on desktop" />
+          <div class="hero-code-visual" aria-hidden="true">
+            <div class="hero-code-header"><span class="hero-code-dots"><i></i><i></i><i></i></span><span>developer.ts</span></div>
+            <pre><code><span class="hero-code-keyword">const</span> developer = {
+  experience: <span class="hero-code-value">"7 years"</span>,
+  focus: <span class="hero-code-value">"End-to-end products"</span>
+};</code></pre>
+            <p class="hero-code-status"><span aria-hidden="true"></span> Ready to build what's next</p>
+          </div>
           <span class="featured-caption"><span><small>Featured project / 01</small><strong>Leo's Fitness Lab</strong></span><span class="featured-arrow" aria-hidden="true">&#8599;</span></span>
         </a>
       </div>
@@ -123,10 +128,10 @@
           <h2 class="section-heading-article">Good products start with clear thinking.</h2>
         </div>
         <div class="about-layout" data-aos="fade-up">
-          <p class="about-lead">I turn complex ideas into useful, dependable digital products.</p>
+          <p class="about-lead">From first interface to production, I build the complete product.</p>
           <div class="about-copy">
-            <p>I'm Rony Smith, a web and AI full-stack developer. I enjoy building products that feel simple to use and solid under the hood.</p>
-            <p>My work spans responsive interfaces, APIs, databases, payments, cloud media, and AI integrations. I communicate clearly, ship maintainable code, and focus on outcomes that help clients move forward.</p>
+            <p>I'm Rony Smith, a Senior Full-Stack Developer with 7 years of experience building reliable web applications and software products.</p>
+            <p>I work across frontend and backend development, databases, REST APIs, third-party integrations, and AI applications. From architecture and implementation to deployment, debugging, and performance optimization, I help bring complete solutions to life.</p>
             <a class="text-link" href="#contact">Tell me what you're building <span aria-hidden="true">&#8594;</span></a>
           </div>
           <figure class="about-photo">
@@ -148,71 +153,38 @@
           <h3 class="frontend-dev-heading" data-aos="fade-up">
             A practical stack for end-to-end delivery
           </h3>
-          <ul class="tech-stack-wrapper">
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/htmllogo.png" alt="Html skill" class="tech-stack-logo" />
-              <span class="tooltip">HTML</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/csslogo.png" alt="css skill" class="tech-stack-logo" />
-              <span class="tooltip">CSS</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/jslogo.png" alt="js skill" class="tech-stack-logo" />
-              <span class="tooltip">JS</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/tailwind.png" alt="tailwind skill" class="tech-stack-logo" />
-              <span class="tooltip">TAILWIND</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/reactlogo.png" alt="react skill" class="tech-stack-logo" />
-              <span class="tooltip">REACTJS</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/nextlogo.png" alt="nextjs skill" class="tech-stack-logo" />
-              <span class="tooltip">NEXTJS</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/node.png" alt="nodejs skill" class="tech-stack-logo" />
-              <span class="tooltip">NODEJS</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/astro.png" alt="astro skill" class="tech-stack-logo" />
-              <span class="tooltip">ASTRO</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/githublogo.png" alt="github skill" class="tech-stack-logo needtobeinvert" />
-              <span class="tooltip">GITHUB</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/gitlogo.png" alt="git skill" class="tech-stack-logo" />
-              <span class="tooltip">GIT</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/mongo.png" alt="tinacms skill" class="tech-stack-logo" />
-              <span class="tooltip">mongo</span>
-            </li>
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/python.jpg" alt="contentful skill" class="tech-stack-logo" />
-              <span class="tooltip">python</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/ailogo.png" alt="figma skill" class="tech-stack-logo" />
-              <span class="tooltip">AI</span>
-            </li>
-          </ul>
+          <div class="capabilities-grid">
+            <article class="capability-card" data-aos="fade-up">
+              <h4>Frontend</h4>
+              <ul class="capability-tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
+              </ul>
+            </article>
+            <article class="capability-card" data-aos="fade-up" data-aos-delay="75">
+              <h4>Backend</h4>
+              <ul class="capability-tags">
+                <li>Python</li><li>Django</li><li>FastAPI</li><li>Node.js</li>
+              </ul>
+            </article>
+            <article class="capability-card" data-aos="fade-up" data-aos-delay="150">
+              <h4>Databases</h4>
+              <ul class="capability-tags">
+                <li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li>
+              </ul>
+            </article>
+            <article class="capability-card" data-aos="fade-up" data-aos-delay="225">
+              <h4>APIs &amp; AI</h4>
+              <ul class="capability-tags">
+                <li>REST APIs</li><li>Third-party integrations</li><li>AI applications</li><li>LLM integrations</li><li>AI automation</li>
+              </ul>
+            </article>
+            <article class="capability-card" data-aos="fade-up" data-aos-delay="300">
+              <h4>Engineering &amp; Delivery</h4>
+              <ul class="capability-tags">
+                <li>Git</li><li>Docker</li><li>Deployment</li><li>Debugging</li><li>Performance optimization</li>
+              </ul>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -223,7 +195,7 @@
           <div><p class="section-kicker">Selected client work</p><h2 class="section-heading-article">Built for the real world.</h2></div>
           <p class="sectionHeadingP"></p>
         </div>
-        <div class="projects-intro"><p>Product thinking, considered design, and dependable engineering across different industries.</p><div class="slider-controls"><button class="slider-button slider-prev" type="button" aria-label="Previous project" title="Previous project">&#8592;</button><button class="slider-button slider-next" type="button" aria-label="Next project" title="Next project">&#8594;</button></div></div>
+        <div class="projects-intro" data-aos="fade-up"><p>Product thinking, considered design, and dependable engineering across different industries.</p><div class="slider-controls"><button class="slider-button slider-prev" type="button" aria-label="Previous project" title="Previous project">&#8592;</button><button class="slider-button slider-next" type="button" aria-label="Next project" title="Next project">&#8594;</button></div></div>
         <div class="project-slider swiper" aria-label="Selected projects carousel">
         <div class="project-boxes-div swiper-wrapper">
           <div class="project-box-wrapper swiper-slide">
@@ -357,13 +329,13 @@
           <div class="logos">
          
 
-            <a href="https://github.com/smithrony0619" target="_blank" aria-label="My github"><svg viewBox="0 0 496 512"
+            <a href="https://github.com/RonySmith0619" target="_blank" rel="noopener noreferrer" aria-label="My GitHub"><svg viewBox="0 0 496 512"
                 class="SocialHandle">
                 <path
                   d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
               </svg></a>
 
-            <a href="smithrony0619@gmail.com" target="_blank" aria-label="My G mail"><svg id="GmailLogo"
+            <a href="mailto:ronysmith@gmail.com" aria-label="Email Rony"><svg id="GmailLogo"
                 viewBox="0 0 512 512">
                 <path
                   d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z" />
@@ -412,6 +384,34 @@
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script>
+    document.querySelectorAll(".hero-title-line").forEach(function (line, lineIndex) {
+      var words = line.textContent.split(" ");
+      var letterIndex = 0;
+      line.replaceChildren();
+      words.forEach(function (word, wordIndex) {
+        var wordSpan = document.createElement("span");
+        wordSpan.className = "hero-title-word";
+        Array.from(word).forEach(function (letter) {
+          var span = document.createElement("span");
+          span.className = "hero-title-letter";
+          span.style.setProperty("--letter-index", letterIndex);
+          var motion = document.createElement("span");
+          motion.className = "hero-title-letter-motion";
+          motion.style.setProperty("--drift-delay", (lineIndex * -850 - letterIndex * 75) + "ms");
+          motion.textContent = letter;
+          span.appendChild(motion);
+          wordSpan.appendChild(span);
+          letterIndex += 1;
+        });
+        line.appendChild(wordSpan);
+        if (wordIndex < words.length - 1) {
+          line.appendChild(document.createTextNode(" "));
+          letterIndex += 1;
+        }
+      });
+      if (lineIndex > 0) line.classList.add("hero-title-line-later");
+    });
+
     AOS.init({ once: true, duration: 750, offset: 70, easing: "ease-out-cubic" });
     new Swiper(".project-slider", {
       slidesPerView: 1,
@@ -423,12 +423,6 @@
       pagination: { el: ".slider-pagination", clickable: true },
       a11y: { enabled: true }
     });
-  </script>
-  <script>
-    function openURL() {
-      var url = "src/pdf/Vinod's Resume.pdf";
-      window.open(url, "_blank");
-    }
   </script>
 </body>
 </html>
