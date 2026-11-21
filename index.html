@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=22" />
   <title>Rony Smith — Senior Full-Stack Engineer &amp; AI Developer</title>
   <script type="application/ld+json">
     {
@@ -37,23 +37,33 @@
     <div class="site-shell">
       <nav class="navbar" aria-label="Primary navigation">
         <a class="brand" href="#home" aria-label="Rony Smith, home">
-          <span class="brand-mark" aria-hidden="true">RS</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" focusable="false">
+              <defs>
+                <linearGradient id="brand-monogram-gradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#55d5ff" />
+                  <stop offset="1" stop-color="#a78bfa" />
+                </linearGradient>
+              </defs>
+              <text class="brand-initial-r" x="6" y="33">R</text>
+              <text class="brand-initial-s" x="23" y="33">S</text>
+            </svg>
+          </span>
           <span class="brand-copy">
-            <strong>Rony Smith</strong>
+            <strong><span>Rony</span> <span class="brand-name-accent">Smith</span></strong>
             <span>Full-stack engineering · AI</span>
           </span>
         </a>
 
         <div class="desktop-navigation">
           <ul class="navigation-list">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#expertise">Expertise</a></li>
-            <li><a href="#projects">Work</a></li>
-            <li><a href="#ai-engineering">AI engineering</a></li>
-            <li><a href="#approach">Approach</a></li>
+            <li><a href="#about" data-magnetic>About</a></li>
+            <li><a href="#experience" data-magnetic>Experience</a></li>
+            <li><a href="#expertise" data-magnetic>Expertise</a></li>
+            <li><a href="#projects" data-magnetic>Work</a></li>
+            <li><a href="#ai-engineering" data-magnetic>AI engineering</a></li>
           </ul>
-          <a class="navigation-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+          <a class="navigation-contact" href="#contact" data-magnetic>Contact <span aria-hidden="true">↗</span></a>
         </div>
 
         <button
@@ -70,13 +80,12 @@
 
       <nav class="mobile-navigation" id="mobile-navigation" aria-label="Mobile navigation" hidden>
         <ul class="mobile-navigation-list">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#expertise">Expertise</a></li>
-          <li><a href="#projects">Selected work</a></li>
-          <li><a href="#ai-engineering">AI engineering</a></li>
-          <li><a href="#approach">Engineering approach</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about" data-magnetic>About</a></li>
+          <li><a href="#experience" data-magnetic>Experience</a></li>
+          <li><a href="#expertise" data-magnetic>Expertise</a></li>
+          <li><a href="#projects" data-magnetic>Selected work</a></li>
+          <li><a href="#ai-engineering" data-magnetic>AI engineering</a></li>
+          <li><a href="#contact" data-magnetic>Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -84,47 +93,74 @@
 
   <main id="main">
     <section class="hero section-shell" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy" data-reveal>
-        <p class="availability"><span class="availability-dot" aria-hidden="true"></span> Available for select projects</p>
-        <p class="eyebrow">Software engineering · Applied AI</p>
-        <h1 id="hero-title">Senior Full-Stack Engineer <span class="hero-title-amp">&amp;</span> <span class="hero-title-accent">AI Developer</span></h1>
-        <p class="hero-supporting">Building scalable software and intelligent AI-powered products.</p>
-        <p class="hero-intro">I design, architect, and build complete web applications—bringing thoughtful interfaces, dependable backend services, and practical AI integrations together from first idea to production.</p>
+      <div class="hero-copy" data-hero-copy>
+        <p class="availability" data-hero-step><span class="availability-dot" aria-hidden="true"></span> Available for select projects</p>
+        <p class="eyebrow" data-hero-step>Software engineering · Applied AI</p>
+        <h1 id="hero-title" data-hero-title>Senior <span class="hero-title-highlight">Full-Stack</span> Engineer <span class="hero-title-amp">&amp;</span> <span class="hero-title-accent">AI Developer</span></h1>
+        <p class="hero-rotator" data-hero-step aria-label="Professional focus: full-stack engineering, applied AI, Python and React.">
+          <span class="hero-rotator-label" aria-hidden="true">FOCUS /</span>
+          <span class="hero-rotator-window" aria-hidden="true">
+            <span class="hero-rotator-track">
+              <span>Full-stack engineering</span>
+              <span>Applied AI</span>
+              <span>Python + React</span>
+              <span>Full-stack engineering</span>
+            </span>
+          </span>
+        </p>
+        <p class="hero-supporting" data-hero-step>Building scalable software and intelligent AI-powered products.</p>
+        <p class="hero-intro" data-hero-step>I design, architect, and build complete web applications—bringing thoughtful interfaces, dependable backend services, and practical AI integrations together from first idea to production.</p>
 
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
-          <a class="button button-quiet" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+        <div class="hero-actions" data-hero-step>
+          <a class="button button-primary" href="#projects" data-magnetic>Explore projects <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="#contact" data-magnetic>Contact me <span aria-hidden="true">↗</span></a>
         </div>
 
-        <div class="hero-proof" aria-label="Professional focus">
+        <div class="hero-proof" aria-label="Professional focus" data-hero-step>
           <span>7+ years in software development</span>
           <span>Python <i aria-hidden="true">·</i> React</span>
           <span>Full-stack <i aria-hidden="true">·</i> AI</span>
         </div>
       </div>
 
-      <a class="hero-feature" href="https://leofitlabs.com/" target="_blank" rel="noopener noreferrer" aria-label="View Leo's Fitness Lab live website">
-        <div class="hero-feature-image">
-          <img
-            src="src/optimized/leo-fitness-lab.jpg"
-            alt="Leo's Fitness Lab website displayed across its desktop homepage"
-            width="1904"
-            height="916"
-            fetchpriority="high"
-            decoding="async"
-          />
-          <span class="image-index" aria-hidden="true">01 / 04</span>
+      <figure class="hero-ai-visual" data-hero-visual data-ai-visual aria-labelledby="hero-ai-caption" aria-describedby="hero-ai-description">
+        <div class="hero-ai-stage" data-ai-stage>
+          <span class="ai-visual-mark" aria-hidden="true">NEURAL SYSTEMS / 01</span>
+          <svg class="hero-ai-fallback" viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <g class="ai-fallback-links">
+              <path d="M62 294 137 220 205 276 280 169 360 229 427 133 510 194 581 111" />
+              <path d="M66 294 155 333 205 276 247 354 360 229 337 119 427 133 476 294 510 194 568 317" />
+              <path d="M137 220 181 111 280 169 337 119 360 229 450 346 476 294 568 317" />
+              <path d="M181 111 247 354 337 119 450 346 581 111" />
+              <path d="M62 294 247 354 476 294 581 111" />
+            </g>
+            <g class="ai-fallback-nodes">
+              <circle cx="62" cy="294" r="4" /><circle cx="137" cy="220" r="3" />
+              <circle cx="181" cy="111" r="4" /><circle cx="155" cy="333" r="3" />
+              <circle cx="205" cy="276" r="5" /><circle cx="247" cy="354" r="3" />
+              <circle cx="280" cy="169" r="4" /><circle cx="337" cy="119" r="3" />
+              <circle cx="360" cy="229" r="6" /><circle cx="427" cy="133" r="4" />
+              <circle cx="450" cy="346" r="3" /><circle cx="476" cy="294" r="5" />
+              <circle cx="510" cy="194" r="4" /><circle cx="568" cy="317" r="3" />
+              <circle cx="581" cy="111" r="5" />
+            </g>
+          </svg>
+          <canvas class="hero-ai-canvas" width="768" height="520" aria-hidden="true"></canvas>
+          <span class="ai-visual-label ai-visual-input" aria-hidden="true">INPUT</span>
+          <span class="ai-visual-label ai-visual-model" aria-hidden="true">MODEL</span>
+          <span class="ai-visual-label ai-visual-output" aria-hidden="true">OUTPUT</span>
         </div>
-        <div class="hero-feature-caption">
+        <figcaption class="hero-feature-caption" id="hero-ai-caption">
           <span>
-            <span class="eyebrow">Selected client work</span>
-            <strong>Leo’s Fitness Lab</strong>
+            <span class="eyebrow">Machine learning · <span class="text-gradient" data-text-reveal="words">Intelligent systems</span></span>
+            <strong>Signals into useful systems</strong>
           </span>
-          <span class="feature-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
+          <a class="feature-arrow" href="#ai-engineering" aria-label="Explore AI engineering section">↘</a>
+        </figcaption>
+        <p class="visually-hidden" id="hero-ai-description">Abstract, animated illustration of a neural network and data signals. It is a conceptual visual, not a depiction of a deployed model or client project.</p>
+      </figure>
 
-      <div class="hero-bottomline" aria-hidden="true">
+      <div class="hero-bottomline" aria-hidden="true" data-hero-bottomline>
         <span>Product thinking</span>
         <span class="bottomline-rule"></span>
         <span>End-to-end engineering</span>
@@ -132,10 +168,13 @@
     </section>
 
     <section class="content-section about-section" id="about" aria-labelledby="about-title">
+      <div class="about-network-layer" data-about-network data-ai-stage aria-hidden="true">
+        <canvas width="768" height="520" aria-hidden="true"></canvas>
+      </div>
       <div class="section-shell">
         <div class="section-intro" data-reveal>
           <p class="eyebrow">About</p>
-          <h2 id="about-title">Engineering the whole product—not just one layer.</h2>
+          <h2 id="about-title" data-text-reveal="words"><span class="text-gradient text-gradient-light">Engineering</span> the whole product—not just one layer.</h2>
         </div>
 
         <div class="about-grid" data-reveal>
@@ -147,7 +186,7 @@
           </figure>
 
           <div class="about-copy">
-            <p class="about-lead">I’m Rony, a software developer with 7+ years of experience building complete web applications.</p>
+            <p class="about-lead" data-text-reveal="rise">I’m Rony, a software developer with 7+ years of experience building complete web applications.</p>
             <p>I work across frontend and backend engineering: shaping application architecture, building user-facing experiences and APIs, integrating services, and carrying products through to deployment.</p>
             <p>My core strengths are Python and React. I’m also focused on AI engineering—bringing LLM integrations, agents, and useful automation into software where they solve a real problem.</p>
             <a class="text-link" href="#experience">How I approach the work <span aria-hidden="true">↓</span></a>
@@ -161,25 +200,25 @@
         <div class="section-intro section-intro-split" data-reveal>
           <div>
             <p class="eyebrow">Professional experience</p>
-            <h2 id="experience-title">A broad view of the system. Ownership through delivery.</h2>
+            <h2 id="experience-title" data-text-reveal="words">A broad view of the system. Ownership through delivery.</h2>
           </div>
-          <p class="section-summary">More than seven years in software development, focused on building across the application stack and solving product problems with practical engineering.</p>
+          <p class="section-summary" data-text-reveal="rise">More than seven years in software development, focused on building across the application stack and solving product problems with practical engineering.</p>
         </div>
 
         <div class="experience-grid">
           <article class="experience-card" data-reveal>
             <span class="experience-number">01</span>
-            <h3>Application architecture</h3>
+            <h3 data-text-reveal="words">Application architecture</h3>
             <p>Connect product needs to clear frontend, backend, API, and data boundaries.</p>
           </article>
           <article class="experience-card" data-reveal>
             <span class="experience-number">02</span>
-            <h3>Full-stack delivery</h3>
+            <h3 data-text-reveal="words">Full-stack delivery</h3>
             <p>Build complete web applications, from responsive interfaces to backend services and integrations.</p>
           </article>
           <article class="experience-card" data-reveal>
             <span class="experience-number">03</span>
-            <h3>AI-enabled products</h3>
+            <h3 data-text-reveal="words">AI-enabled products</h3>
             <p>Apply AI and LLM integrations thoughtfully as part of a useful, end-to-end software experience.</p>
           </article>
         </div>
@@ -196,15 +235,27 @@
         <div class="section-intro section-intro-split" data-reveal>
           <div>
             <p class="eyebrow">Technical expertise</p>
-            <h2 id="expertise-title">A practical toolkit for shipping complete products.</h2>
+            <h2 id="expertise-title" data-text-reveal="words">A practical toolkit for shipping complete products.</h2>
           </div>
-          <p class="section-summary">Organized around engineering responsibilities—not a wall of logos or arbitrary proficiency scores.</p>
+          <p class="section-summary" data-text-reveal="rise">Organized around engineering responsibilities—not a wall of logos or arbitrary proficiency scores.</p>
         </div>
 
+        <nav class="expertise-map" aria-label="Explore engineering disciplines" data-reveal>
+          <a class="expertise-map-node" href="#expertise-frontend">Frontend</a>
+          <span class="expertise-map-link" aria-hidden="true"></span>
+          <a class="expertise-map-node" href="#expertise-backend">Backend</a>
+          <span class="expertise-map-link" aria-hidden="true"></span>
+          <a class="expertise-map-node" href="#expertise-data">Data</a>
+          <span class="expertise-map-link" aria-hidden="true"></span>
+          <a class="expertise-map-node" href="#expertise-ai">AI</a>
+          <span class="expertise-map-link" aria-hidden="true"></span>
+          <a class="expertise-map-node" href="#expertise-delivery">Delivery</a>
+        </nav>
+
         <div class="expertise-grid">
-          <article class="expertise-card" data-reveal>
+          <article class="expertise-card" id="expertise-frontend" data-reveal>
             <span class="expertise-index">01</span>
-            <h3>Frontend engineering</h3>
+            <h3 data-text-reveal="words">Frontend engineering</h3>
             <p>Interfaces that are considered, responsive, accessible, and maintainable.</p>
             <ul class="expertise-list">
               <li>React</li><li>JavaScript</li><li>CSS</li><li>Frontend architecture</li>
@@ -212,9 +263,9 @@
             <p class="verification-note">[Confirm Next.js and TypeScript before listing.]</p>
           </article>
 
-          <article class="expertise-card" data-reveal>
+          <article class="expertise-card" id="expertise-backend" data-reveal>
             <span class="expertise-index">02</span>
-            <h3>Backend engineering</h3>
+            <h3 data-text-reveal="words">Backend engineering</h3>
             <p>Application services and integrations designed around the product’s needs.</p>
             <ul class="expertise-list">
               <li>Python</li><li>REST API development</li><li>Backend architecture</li><li>Third-party integrations</li>
@@ -222,9 +273,9 @@
             <p class="verification-note">[Confirm Node.js before listing.]</p>
           </article>
 
-          <article class="expertise-card" data-reveal>
+          <article class="expertise-card" id="expertise-data" data-reveal>
             <span class="expertise-index">03</span>
-            <h3>Database engineering</h3>
+            <h3 data-text-reveal="words">Database engineering</h3>
             <p>Model application data around clear relationships, constraints, and access patterns.</p>
             <ul class="expertise-list">
               <li>Database design</li>
@@ -233,9 +284,9 @@
             </ul>
           </article>
 
-          <article class="expertise-card" data-reveal>
+          <article class="expertise-card" id="expertise-delivery" data-reveal>
             <span class="expertise-index">04</span>
-            <h3>Infrastructure &amp; delivery</h3>
+            <h3 data-text-reveal="words">Infrastructure &amp; delivery</h3>
             <p>Ship, operate, and improve web applications with attention to quality and performance.</p>
             <ul class="expertise-list">
               <li>Git</li><li>Cloud deployment</li><li>Application performance</li>
@@ -243,9 +294,9 @@
             <p class="verification-note">[Add verified cloud providers and CI/CD tools.]</p>
           </article>
 
-          <article class="expertise-card expertise-card-ai" data-reveal>
+          <article class="expertise-card expertise-card-ai" id="expertise-ai" data-reveal>
             <span class="expertise-index">05</span>
-            <h3>AI engineering</h3>
+            <h3 data-text-reveal="words">AI engineering</h3>
             <p>Integrate intelligent capabilities into useful application workflows.</p>
             <ul class="expertise-list">
               <li>LLM integrations</li><li>AI agents</li><li>Workflow automation</li>
@@ -258,12 +309,12 @@
 
     <section class="content-section projects-section" id="projects" aria-labelledby="projects-title">
       <div class="section-shell">
-        <div class="section-intro section-intro-split" data-reveal>
+        <div class="section-intro section-intro-split">
           <div>
             <p class="eyebrow">Selected work</p>
-            <h2 id="projects-title">Real products. More engineering context to come.</h2>
+            <h2 id="projects-title" data-text-reveal="words">Real products. More engineering context to come.</h2>
           </div>
-          <p class="section-summary">Four live client projects are represented here. I’m adding the verified implementation details rather than guessing at scope, stack, or results.</p>
+          <p class="section-summary" data-text-reveal="rise">Four live client projects are represented here. I’m adding the verified implementation details rather than guessing at scope, stack, or results.</p>
         </div>
 
         <div class="project-controls" role="group" aria-label="Project carousel controls">
@@ -283,7 +334,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Fitness</p>
-                <h3>Leo’s Fitness Lab</h3>
+                <h3 data-text-reveal="words" data-text-hover="letters">Leo’s Fitness Lab</h3>
                 <p class="project-summary">A digital home for a personal-training studio, introducing its fitness programs and helping prospective clients take the next step.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -300,7 +351,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Logistics</p>
-                <h3>Xan Systems</h3>
+                <h3 data-text-reveal="words" data-text-hover="letters">Xan Systems</h3>
                 <p class="project-summary">A web presence for a family-owned carrier specializing in refrigerated and heated full-truckload transportation across Canada and the United States.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -317,7 +368,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Consulting</p>
-                <h3>Luxury Consulting Online</h3>
+                <h3 data-text-reveal="words" data-text-hover="letters">Luxury Consulting Online</h3>
                 <p class="project-summary">A digital presence for a consultancy helping businesses and luxury brands with strategy, business planning, and marketing.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -334,7 +385,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Apparel</p>
-                <h3>Senestudio</h3>
+                <h3 data-text-reveal="words" data-text-hover="letters">Senestudio</h3>
                 <p class="project-summary">A sustainable custom-clothing brand focused on individualized fit, premium craftsmanship, and responsible manufacturing.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -359,8 +410,8 @@
       <div class="section-shell ai-layout">
         <div class="ai-copy" data-reveal>
           <p class="eyebrow">AI engineering</p>
-          <h2 id="ai-title">Intelligence should earn its place in the product.</h2>
-          <p>I’m focused on AI-powered applications, LLM integrations, agent workflows, and intelligent automation—applied to clear user needs, not added for novelty.</p>
+          <h2 id="ai-title" data-text-reveal="words"><span class="text-gradient">Intelligence</span> should earn its place in the product.</h2>
+          <p data-text-reveal="rise">I’m focused on AI-powered applications, LLM integrations, agent workflows, and intelligent automation—applied to clear user needs, not added for novelty.</p>
           <ul class="ai-focus-list">
             <li>LLM-powered application features</li>
             <li>AI API integrations</li>
@@ -372,54 +423,21 @@
 
         <div class="ai-visual" role="group" aria-label="AI product flow: problem, context and rules, model, reviewed result" data-reveal>
           <p class="ai-visual-label">A product-first AI workflow</p>
-          <div class="ai-flow">
-            <span>Problem</span>
+          <div class="ai-flow" role="group" aria-label="Interactive AI product workflow">
+            <button class="ai-node" type="button" aria-pressed="true" aria-controls="ai-step-description" data-ai-description="Define the user outcome before choosing a model.">Problem</button>
             <i aria-hidden="true"></i>
-            <span>Context<br />&amp; rules</span>
+            <button class="ai-node" type="button" aria-pressed="false" aria-controls="ai-step-description" data-ai-description="Provide only relevant context, constraints, and permissions.">Context<br />&amp; rules</button>
             <i aria-hidden="true"></i>
-            <span>Model</span>
+            <button class="ai-node" type="button" aria-pressed="false" aria-controls="ai-step-description" data-ai-description="Treat the model as one service within the larger application.">Model</button>
             <i aria-hidden="true"></i>
-            <span>Useful result<br />with review</span>
+            <button class="ai-node" type="button" aria-pressed="false" aria-controls="ai-step-description" data-ai-description="Validate outputs, handle uncertainty, and keep human review where it matters.">Useful result<br />with review</button>
           </div>
+          <p class="ai-step-description" id="ai-step-description" aria-live="polite">Define the user outcome before choosing a model.</p>
           <p class="ai-placeholder"><span class="placeholder-label">Project evidence · To add</span>[Add a real AI project, your contribution, verified technologies, and evaluation approach before presenting an implementation case study.]</p>
         </div>
       </div>
     </section>
 
-    <section class="content-section philosophy-section" id="approach" aria-labelledby="approach-title">
-      <div class="section-shell">
-        <div class="section-intro section-intro-split" data-reveal>
-          <div>
-            <p class="eyebrow">Engineering philosophy</p>
-            <h2 id="approach-title">Good engineering makes the next decision easier.</h2>
-          </div>
-          <p class="section-summary">A practical approach to building software that is understandable, dependable, and useful.</p>
-        </div>
-
-        <div class="philosophy-grid">
-          <article data-reveal>
-            <span>01</span>
-            <h3>Keep the architecture legible</h3>
-            <p>Prefer clear boundaries and maintainable systems over complexity without a reason.</p>
-          </article>
-          <article data-reveal>
-            <span>02</span>
-            <h3>Design for the real workload</h3>
-            <p>Balance scalability and performance with the needs of the product today.</p>
-          </article>
-          <article data-reveal>
-            <span>03</span>
-            <h3>Make reliability part of the feature</h3>
-            <p>Consider security, errors, and integration behavior as part of a complete experience.</p>
-          </article>
-          <article data-reveal>
-            <span>04</span>
-            <h3>Use AI with intent</h3>
-            <p>Start from a user problem, make uncertainty visible, and keep people meaningfully in control.</p>
-          </article>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer" id="contact">
@@ -427,11 +445,11 @@
       <div class="contact-panel" data-reveal>
         <div class="contact-copy">
           <p class="eyebrow">Contact</p>
-          <h2>Have a meaningful product to build?</h2>
-          <p>I’m available for select projects and conversations about full-stack engineering and AI-enabled software.</p>
+          <h2 data-text-reveal="words">Have a meaningful product to build?</h2>
+          <p data-text-reveal="rise">I’m available for select projects and conversations about full-stack engineering and AI-enabled software.</p>
           <div class="contact-actions">
-            <a class="button button-primary" href="https://calendly.com/smithrony0619/" target="_blank" rel="noopener noreferrer">Schedule a conversation <span aria-hidden="true">↗</span></a>
-            <a class="button button-quiet" href="mailto:ronysmith@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="https://calendly.com/smithrony0619/" target="_blank" rel="noopener noreferrer" data-magnetic>Schedule a conversation <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="mailto:ronysmith@gmail.com" data-magnetic>Email me <span aria-hidden="true">↗</span></a>
           </div>
           <div class="contact-socials">
             <a href="https://github.com/RonySmith0619" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
@@ -440,7 +458,7 @@
         </div>
 
         <div class="contact-form-wrap">
-          <h3>Tell me what you’re working on</h3>
+          <h3 data-text-reveal="words">Tell me what you’re working on</h3>
           <p>Share a few details and I’ll get back to you.</p>
           <form action="https://formsubmit.co/ronysmith@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="New portfolio contact message" />
@@ -471,6 +489,6 @@
     </div>
   </footer>
 
-  <script src="main.js" defer></script>
+  <script src="main.js?v=14" defer></script>
 </body>
 </html>

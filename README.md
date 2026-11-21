@@ -7,17 +7,17 @@ A responsive, single-page portfolio for Rony Smith. The site presents full-stack
 - **Hero:** professional positioning, availability, specialties, and primary calls to action.
 - **About and experience:** full-stack background and a clearly marked career-history placeholder.
 - **Technical expertise:** engineering disciplines, with verification notes for tools that still need confirmation.
-- **Selected work:** four existing client projects with live links and project-detail placeholders.
+- **Selected work:** four existing client projects with live links and project-detail placeholders, with a separate technology illustration as the section background.
 - **AI engineering:** stated focus areas and a placeholder for a verified AI case study.
 - **Engineering philosophy and contact:** principles, email, Calendly, GitHub, and the contact form.
 
 ## Technology
 
-This is a static site built with HTML, CSS, and vanilla JavaScript. It has no package installation or build step. The project carousel uses native horizontal scrolling and scroll snapping; the mobile menu and scroll behavior are implemented in `main.js`.
+This is a static site built with HTML, CSS, and vanilla JavaScript. It has no package installation or build step. The project carousel uses native horizontal scrolling and scroll snapping; the mobile menu and scroll behavior are implemented in `main.js`. Typography motion uses character-level hero reveals, magnetic hero letters, staggered word reveals, animated gradient accents, and a CSS-driven rotating focus line, triggered with `IntersectionObserver`. Fine-pointer interactions include magnetic navigation and buttons, a native-pointer glow halo, restrained project-card tilt and spotlight, technology-badge glow, and cursor-reactive experience borders. Canvas neural-network particles remain limited to the hero and About visuals. Pointer effects are disabled for reduced-motion preferences and coarse/mobile pointers; no animation-library dependency is required.
 
 Google Fonts are loaded from Google Fonts. The contact form submits to FormSubmit. These external services require an internet connection.
 
-The portfolio screenshots and portrait use compressed JPEGs in `src/optimized/`; the original images remain in their existing asset folders.
+The portfolio screenshots, portrait, project-section illustration, and hero, experience, and AI section backgrounds use JPEGs in `src/optimized/`; the original images remain in their existing asset folders. The hero image is cropped to exclude the reference mockup's embedded text and navigation. The experience and AI Engineering sections use distinct, darkened image backdrops behind the live content and interactive visuals.
 
 ## Preview locally
 
