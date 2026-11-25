@@ -217,12 +217,20 @@ function splitText(element, options) {
       if (options.characters && !gradientParent) {
         Array.from(part).forEach(function (character) {
           const letter = document.createElement("span");
-          letter.className = "hero-char";
-          letter.style.setProperty("--char-index", String(characterIndex));
-          const magneticCharacter = document.createElement("span");
-          magneticCharacter.className = "hero-char-magnetic";
-          magneticCharacter.textContent = character;
-          letter.appendChild(magneticCharacter);
+          letter.className = options.hero ? "hero-char" : "text-char";
+          letter.style.setProperty(
+            options.hero ? "--char-index" : "--text-char-index",
+            String(characterIndex)
+          );
+          if (options.hero) {
+            const magneticCharacter = document.createElement("span");
+            magneticCharacter.className = "hero-char-magnetic";
+            magneticCharacter.textContent = character;
+            letter.appendChild(magneticCharacter);
+          } else {
+            if (options.hoverLetters) letter.classList.add("project-title-letter");
+            letter.textContent = character;
+          }
           word.appendChild(letter);
           characterIndex += 1;
         });
@@ -294,10 +302,10 @@ if ("IntersectionObserver" in window) {
   document.body.classList.add("js-motion");
   splitText(heroTitle, { hero: true, characters: true });
   textRevealElements.forEach(function (element) {
-    if (element.dataset.textReveal === "words") {
+    if (element.dataset.textReveal === "words" || element.dataset.textReveal === "letters") {
       splitText(element, {
         hero: false,
-        characters: false,
+        characters: element.dataset.textReveal === "letters",
         hoverLetters: element.dataset.textHover === "letters"
       });
     }
@@ -700,9 +708,63 @@ function initializeNeuralNetwork(aiVisual, aiStage, interactionTarget, isBackgro
   resizeNetwork();
 }
 
+function initializeHeroLottie() {
+  const container = document.querySelector("[data-lottie]");
+  if (!container) return;
+
+  if (!window.lottie || typeof window.lottie.loadAnimation !== "function") {
+    console.warn("Lottie is unavailable; showing the static hero animation fallback.");
+    return;
+  }
+
+  const animation = window.lottie.loadAnimation({
+    container: container,
+    renderer: "svg",
+    loop: true,
+    autoplay: !reducedMotionPreference.matches,
+    path: "src/animations/hero-signal.json",
+    rendererSettings: { preserveAspectRatio: "xMidYMid meet" }
+  });
+  let isVisible = false;
+
+  animation.addEventListener("DOMLoaded", function () {
+    container.classList.add("is-lottie-ready");
+    if (reducedMotionPreference.matches) animation.goToAndStop(0, true);
+    else if (!isVisible) animation.pause();
+  });
+  animation.addEventListener("data_failed", function () {
+    console.error("Could not load src/animations/hero-signal.json.");
+  });
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        isVisible = entry.isIntersecting;
+        if (reducedMotionPreference.matches || !isVisible) animation.pause();
+        else animation.play();
+      });
+    });
+    observer.observe(container);
+  } else if (!reducedMotionPreference.matches) {
+    animation.play();
+  }
+
+  function handleMotionPreferenceChange() {
+    if (reducedMotionPreference.matches) animation.goToAndStop(0, true);
+    else if (isVisible || !("IntersectionObserver" in window)) animation.play();
+  }
+
+  if (typeof reducedMotionPreference.addEventListener === "function") {
+    reducedMotionPreference.addEventListener("change", handleMotionPreferenceChange);
+  } else {
+    reducedMotionPreference.addListener(handleMotionPreferenceChange);
+  }
+}
+
 const heroAiVisual = document.querySelector("[data-ai-visual]");
 const heroAiStage = heroAiVisual ? heroAiVisual.querySelector("[data-ai-stage]") : null;
 initializeNeuralNetwork(heroAiVisual, heroAiStage, heroAiStage, false);
+initializeHeroLottie();
 
 const aboutSection = document.getElementById("about");
 const aboutNetworkStage = aboutSection ? aboutSection.querySelector("[data-about-network]") : null;

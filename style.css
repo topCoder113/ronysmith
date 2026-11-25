@@ -589,7 +589,8 @@ body.js-motion .hero-bottomline {
 }
 
 body.js-motion.motion-started .hero-gradient-word,
-[data-text-reveal="words"].is-text-visible .text-gradient-word {
+[data-text-reveal="words"].is-text-visible .text-gradient-word,
+[data-text-reveal="letters"].is-text-visible .text-gradient-word {
   animation-play-state: running;
 }
 
@@ -824,6 +825,45 @@ body.js-motion.motion-started .hero-gradient-word,
 .hero-ai-canvas {
   z-index: 2;
   display: block;
+}
+
+.hero-lottie {
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  left: 50%;
+  width: clamp(88px, 17vw, 154px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.hero-lottie svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.hero-lottie-fallback {
+  fill: none;
+  stroke: rgba(99, 211, 255, .76);
+  stroke-width: 1.5;
+  filter: drop-shadow(0 0 7px rgba(83, 192, 239, .48));
+  transition: opacity .3s ease;
+}
+
+.hero-lottie-fallback circle:nth-child(2) {
+  stroke: rgba(177, 147, 255, .78);
+}
+
+.hero-lottie-fallback .hero-lottie-core {
+  fill: #a9eaff;
+  stroke: none;
+}
+
+.hero-lottie.is-lottie-ready .hero-lottie-fallback {
+  opacity: 0;
 }
 
 .ai-visual-mark,
@@ -1128,6 +1168,10 @@ body.js-motion .about-grid.is-visible .portrait-image {
   display: inline-block;
 }
 
+.text-char {
+  display: inline-block;
+}
+
 body.js-motion [data-text-reveal="words"] .text-word {
   opacity: 0;
   filter: blur(5px);
@@ -1137,6 +1181,34 @@ body.js-motion [data-text-reveal="words"] .text-word {
 }
 
 body.js-motion [data-text-reveal="words"].is-text-visible .text-word {
+  opacity: 1;
+  filter: blur(0);
+  transform: none;
+}
+
+body.js-motion [data-text-reveal="letters"] .text-char {
+  opacity: 0;
+  filter: blur(4px);
+  transform: translate3d(0, .45em, 0);
+  transition: opacity .42s ease, filter .5s ease, transform .55s var(--ease-out);
+  transition-delay: calc(.025s + var(--text-char-index, 0) * 11ms);
+}
+
+body.js-motion [data-text-reveal="letters"].is-text-visible .text-char {
+  opacity: 1;
+  filter: blur(0);
+  transform: none;
+}
+
+body.js-motion [data-text-reveal="letters"] .text-gradient-word {
+  opacity: 0;
+  filter: blur(4px);
+  transform: translate3d(0, .45em, 0);
+  transition: opacity .42s ease, filter .5s ease, transform .55s var(--ease-out);
+  transition-delay: calc(.025s + var(--word-index, 0) * 11ms);
+}
+
+body.js-motion [data-text-reveal="letters"].is-text-visible .text-gradient-word {
   opacity: 1;
   filter: blur(0);
   transform: none;
@@ -2723,6 +2795,8 @@ body.js-motion [data-reveal].is-visible {
   }
 
   body.js-motion [data-text-reveal="words"] .text-word,
+  body.js-motion [data-text-reveal="letters"] .text-char,
+  body.js-motion [data-text-reveal="letters"] .text-gradient-word,
   body.js-motion [data-text-reveal="rise"] {
     opacity: 1 !important;
     filter: none !important;

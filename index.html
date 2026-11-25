@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=22" />
+  <link rel="stylesheet" href="style.css?v=23" />
   <title>Rony Smith — Senior Full-Stack Engineer &amp; AI Developer</title>
   <script type="application/ld+json">
     {
@@ -146,6 +146,13 @@
             </g>
           </svg>
           <canvas class="hero-ai-canvas" width="768" height="520" aria-hidden="true"></canvas>
+          <div class="hero-lottie" data-lottie aria-hidden="true">
+            <svg class="hero-lottie-fallback" viewBox="0 0 160 160" focusable="false">
+              <circle cx="80" cy="80" r="52" />
+              <circle cx="80" cy="80" r="34" />
+              <circle class="hero-lottie-core" cx="80" cy="80" r="7" />
+            </svg>
+          </div>
           <span class="ai-visual-label ai-visual-input" aria-hidden="true">INPUT</span>
           <span class="ai-visual-label ai-visual-model" aria-hidden="true">MODEL</span>
           <span class="ai-visual-label ai-visual-output" aria-hidden="true">OUTPUT</span>
@@ -174,13 +181,13 @@
       <div class="section-shell">
         <div class="section-intro" data-reveal>
           <p class="eyebrow">About</p>
-          <h2 id="about-title" data-text-reveal="words"><span class="text-gradient text-gradient-light">Engineering</span> the whole product—not just one layer.</h2>
+          <h2 id="about-title" data-text-reveal="letters"><span class="text-gradient text-gradient-light">Engineering</span> the whole product—not just one layer.</h2>
         </div>
 
         <div class="about-grid" data-reveal>
           <figure class="portrait-frame">
             <div class="portrait-image">
-              <img src="src/optimized/rony-portrait.jpg" alt="Rony Smith at his computer" width="960" height="768" loading="lazy" decoding="async" />
+              <img src="src/optimized/rony-about.png" alt="Rony Smith seated at his computer" width="840" height="840" loading="lazy" decoding="async" />
             </div>
             <figcaption>Rony Smith <span>Full-stack software engineer</span></figcaption>
           </figure>
@@ -200,7 +207,7 @@
         <div class="section-intro section-intro-split" data-reveal>
           <div>
             <p class="eyebrow">Professional experience</p>
-            <h2 id="experience-title" data-text-reveal="words">A broad view of the system. Ownership through delivery.</h2>
+            <h2 id="experience-title" data-text-reveal="letters">A broad view of the system. Ownership through delivery.</h2>
           </div>
           <p class="section-summary" data-text-reveal="rise">More than seven years in software development, focused on building across the application stack and solving product problems with practical engineering.</p>
         </div>
@@ -208,17 +215,17 @@
         <div class="experience-grid">
           <article class="experience-card" data-reveal>
             <span class="experience-number">01</span>
-            <h3 data-text-reveal="words">Application architecture</h3>
+            <h3 data-text-reveal="letters">Application architecture</h3>
             <p>Connect product needs to clear frontend, backend, API, and data boundaries.</p>
           </article>
           <article class="experience-card" data-reveal>
             <span class="experience-number">02</span>
-            <h3 data-text-reveal="words">Full-stack delivery</h3>
+            <h3 data-text-reveal="letters">Full-stack delivery</h3>
             <p>Build complete web applications, from responsive interfaces to backend services and integrations.</p>
           </article>
           <article class="experience-card" data-reveal>
             <span class="experience-number">03</span>
-            <h3 data-text-reveal="words">AI-enabled products</h3>
+            <h3 data-text-reveal="letters">AI-enabled products</h3>
             <p>Apply AI and LLM integrations thoughtfully as part of a useful, end-to-end software experience.</p>
           </article>
         </div>
@@ -235,7 +242,7 @@
         <div class="section-intro section-intro-split" data-reveal>
           <div>
             <p class="eyebrow">Technical expertise</p>
-            <h2 id="expertise-title" data-text-reveal="words">A practical toolkit for shipping complete products.</h2>
+            <h2 id="expertise-title" data-text-reveal="letters">A practical toolkit for shipping complete products.</h2>
           </div>
           <p class="section-summary" data-text-reveal="rise">Organized around engineering responsibilities—not a wall of logos or arbitrary proficiency scores.</p>
         </div>
@@ -255,7 +262,7 @@
         <div class="expertise-grid">
           <article class="expertise-card" id="expertise-frontend" data-reveal>
             <span class="expertise-index">01</span>
-            <h3 data-text-reveal="words">Frontend engineering</h3>
+            <h3 data-text-reveal="letters">Frontend engineering</h3>
             <p>Interfaces that are considered, responsive, accessible, and maintainable.</p>
             <ul class="expertise-list">
               <li>React</li><li>JavaScript</li><li>CSS</li><li>Frontend architecture</li><li>Next.js</li><li>TypeScript</li>
@@ -264,7 +271,7 @@
 
           <article class="expertise-card" id="expertise-backend" data-reveal>
             <span class="expertise-index">02</span>
-            <h3 data-text-reveal="words">Backend engineering</h3>
+            <h3 data-text-reveal="letters">Backend engineering</h3>
             <p>Application services and integrations designed around the product’s needs.</p>
             <ul class="expertise-list">
               <li>Python</li><li>REST API development</li><li>Backend architecture</li><li>Third-party integrations</li><li>Node.js</li>
@@ -273,7 +280,7 @@
 
           <article class="expertise-card" id="expertise-data" data-reveal>
             <span class="expertise-index">03</span>
-            <h3 data-text-reveal="words">Database engineering</h3>
+            <h3 data-text-reveal="letters">Database engineering</h3>
             <p>Model application data around clear relationships, constraints, and access patterns.</p>
             <ul class="expertise-list">
               <li>Database design</li>
@@ -284,7 +291,7 @@
 
           <article class="expertise-card" id="expertise-delivery" data-reveal>
             <span class="expertise-index">04</span>
-            <h3 data-text-reveal="words">Infrastructure &amp; delivery</h3>
+            <h3 data-text-reveal="letters">Infrastructure &amp; delivery</h3>
             <p>Ship, operate, and improve web applications with attention to quality and performance.</p>
             <ul class="expertise-list">
               <li>Git</li><li>Cloud deployment</li><li>Application performance</li><li>CI/CD</li>
@@ -293,7 +300,7 @@
 
           <article class="expertise-card expertise-card-ai" id="expertise-ai" data-reveal>
             <span class="expertise-index">05</span>
-            <h3 data-text-reveal="words">AI engineering</h3>
+            <h3 data-text-reveal="letters">AI engineering</h3>
             <p>Integrate intelligent capabilities into useful application workflows.</p>
             <ul class="expertise-list">
               <li>LLM integrations</li><li>AI agents</li><li>Workflow automation</li><li>RAG</li><li>OpenAI API</li>
@@ -309,7 +316,7 @@
         <div class="section-intro section-intro-split">
           <div>
             <p class="eyebrow">Selected work</p>
-            <h2 id="projects-title" data-text-reveal="words">Real products. More engineering context to come.</h2>
+            <h2 id="projects-title" data-text-reveal="letters">Real products. More engineering context to come.</h2>
           </div>
           <p class="section-summary" data-text-reveal="rise">Four live client projects are represented here. I’m adding the verified implementation details rather than guessing at scope, stack, or results.</p>
         </div>
@@ -331,7 +338,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Fitness</p>
-                <h3 data-text-reveal="words" data-text-hover="letters">Leo’s Fitness Lab</h3>
+                <h3 data-text-reveal="letters" data-text-hover="letters">Leo’s Fitness Lab</h3>
                 <p class="project-summary">A digital home for a personal-training studio, introducing its fitness programs and helping prospective clients take the next step.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -348,7 +355,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Logistics</p>
-                <h3 data-text-reveal="words" data-text-hover="letters">Xan Systems</h3>
+                <h3 data-text-reveal="letters" data-text-hover="letters">Xan Systems</h3>
                 <p class="project-summary">A web presence for a family-owned carrier specializing in refrigerated and heated full-truckload transportation across Canada and the United States.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -365,7 +372,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Consulting</p>
-                <h3 data-text-reveal="words" data-text-hover="letters">Luxury Consulting Online</h3>
+                <h3 data-text-reveal="letters" data-text-hover="letters">Luxury Consulting Online</h3>
                 <p class="project-summary">A digital presence for a consultancy helping businesses and luxury brands with strategy, business planning, and marketing.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -382,7 +389,7 @@
               </div>
               <div class="project-content">
                 <p class="eyebrow">Client website <span>·</span> Apparel</p>
-                <h3 data-text-reveal="words" data-text-hover="letters">Senestudio</h3>
+                <h3 data-text-reveal="letters" data-text-hover="letters">Senestudio</h3>
                 <p class="project-summary">A sustainable custom-clothing brand focused on individualized fit, premium craftsmanship, and responsible manufacturing.</p>
                 <div class="project-placeholder">
                   <span class="placeholder-label">Case study details · To verify</span>
@@ -407,7 +414,7 @@
       <div class="section-shell ai-layout">
         <div class="ai-copy" data-reveal>
           <p class="eyebrow">AI engineering</p>
-          <h2 id="ai-title" data-text-reveal="words"><span class="text-gradient">Intelligence</span> should earn its place in the product.</h2>
+          <h2 id="ai-title" data-text-reveal="letters"><span class="text-gradient">Intelligence</span> should earn its place in the product.</h2>
           <p data-text-reveal="rise">I’m focused on AI-powered applications, LLM integrations, agent workflows, and intelligent automation—applied to clear user needs, not added for novelty.</p>
           <ul class="ai-focus-list">
             <li>LLM-powered application features</li>
@@ -442,7 +449,7 @@
       <div class="contact-panel" data-reveal>
         <div class="contact-copy">
           <p class="eyebrow">Contact</p>
-          <h2 data-text-reveal="words">Have a meaningful product to build?</h2>
+          <h2 data-text-reveal="letters">Have a meaningful product to build?</h2>
           <p data-text-reveal="rise">I’m available for select projects and conversations about full-stack engineering and AI-enabled software.</p>
           <div class="contact-actions">
             <a class="button button-primary" href="https://calendly.com/smithrony0619/" target="_blank" rel="noopener noreferrer" data-magnetic>Schedule a conversation <span aria-hidden="true">↗</span></a>
@@ -455,7 +462,7 @@
         </div>
 
         <div class="contact-form-wrap">
-          <h3 data-text-reveal="words">Tell me what you’re working on</h3>
+          <h3 data-text-reveal="letters">Tell me what you’re working on</h3>
           <p>Share a few details and I’ll get back to you.</p>
           <form action="https://formsubmit.co/ronysmith@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="New portfolio contact message" />
@@ -486,6 +493,7 @@
     </div>
   </footer>
 
-  <script src="main.js?v=14" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js" defer></script>
+  <script src="main.js?v=15" defer></script>
 </body>
 </html>
